@@ -15,5 +15,5 @@ Uma ferramenta de linha de comando (CLI) construída em Python para consultar co
 
 1. Clone o repositório:
    ```bash
-   git clone [https://github.com/SEU-USUARIO/projeto-cli-cotacao.git](https://github.com/SEU-USUARIO/projeto-cli-cotacao.git)
-   cd projeto-cli-cotacao
+   git clone [https://github.com/lucasfreitas16/cli-cotacao.git](https://github.com/lucasfreitas16/cli-cotacao.git)
+   cd cli-cotacao
